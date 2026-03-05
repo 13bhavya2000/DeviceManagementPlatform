@@ -1,0 +1,6 @@
+@DeviceManagementPlatform_HostAddress = http://localhost:5252
+
+GET {{DeviceManagementPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
